@@ -4,754 +4,849 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Avdhesh Singh Chouhan | Principal AI Architect</title>
+    <title>Avdhesh Singh Chouhan — Principal AI Architect</title>
     <meta name="description"
-        content="Principal AI Architect in London (10+ years) specializing in multi-agent AI operating systems, Model Context Protocol (MCP), LLM evaluation harnesses, and hybrid GPU serving. Co-author of Verdict (arXiv:2610.20778).">
+        content="London-based Principal AI Architect (10+ years) building distributed multi-agent AI operating systems, MCP substrates, LLM evaluation harnesses, and hybrid GPU infrastructure. Co-author of Verdict (arXiv:2610.20778).">
     <link rel="stylesheet" href="assets/css/main.css">
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="icon" type="image/png" href="favicon.png" />
 </head>
 
 <body>
 
-    <header>
-        <div class="container">
-            <a href="#" class="logo">ASC</a>
-            <nav class="nav-links">
-                <a href="#about">About</a>
-                <a href="#domains">Expertise</a>
-                <a href="#publications">Research</a>
-                <a href="#projects">Work</a>
+    <!-- Navigation -->
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a href="#" class="brand">
+                <span class="brand-mark">AC</span>
+                <span>Avdhesh Chouhan</span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#research">Research</a>
+                <a href="#work">Systems</a>
+                <a href="#expertise">Stack</a>
                 <a href="#experience">Experience</a>
+                <a href="#philosophy">Principles</a>
                 <a href="blog/index.html">Blog</a>
-                <a href="#contact">Contact</a>
+                <a href="Avdhesh_Chouhan_Resume.pdf" target="_blank" rel="noopener" class="nav-cta">
+                    <i class="fas fa-file-pdf"></i> Resume
+                </a>
             </nav>
         </div>
     </header>
 
     <main>
-        <!-- Hero Section -->
-        <section class="hero">
+        <!-- Hero -->
+        <section class="hero" id="top">
             <div class="container">
-                <div class="hero-content">
-                    <span class="hero-overline">PRINCIPAL AI ARCHITECT · LONDON, UK</span>
-                    <h1 class="hero-name"
-                        style="font-size: 3rem; margin-bottom: 1rem; color: var(--text-primary); text-transform: none; letter-spacing: normal;">
-                        Avdhesh Singh Chouhan</h1>
-                    <h2>Multi-Agent Operating Systems, Frontier Evaluations &amp; LLM Infrastructure.</h2>
-                    <p>10+ years architecting and shipping production AI systems from zero to scale. Founding Principal AI Architect at <strong>LEC AI Limited</strong>—building <strong>Donnie</strong> (distributed multi-agent AI OS with MCP substrate &amp; 4-layer memory), co-authoring <strong>Verdict</strong> (<a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener">arXiv:2610.20778</a>), and scaling hybrid private-GPU serving clusters.</p>
-                    <div class="hero-actions">
-                        <a href="#projects" class="btn btn-primary">View My Work</a>
-                        <a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener" class="btn btn-outline">Verdict Paper</a>
-                        <a href="Avdhesh_Chouhan_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">Resume PDF</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <img src="assets/Avdhesh-Image.png" alt="Avdhesh Singh Chouhan">
-                </div>
-            </div>
-            <a href="#about" class="scroll-down-btn" aria-label="Scroll to About">
-                <i class="fas fa-chevron-down"></i>
-            </a>
-        </section>
+                <div class="hero-grid">
+                    <div>
+                        <div class="status-pill">
+                            <span class="status-dot"></span>
+                            <span>LONDON, UK · UK RIGHT TO WORK · 10+ YEARS IN AI SYSTEMS</span>
+                        </div>
+                        <h1 class="hero-title">Avdhesh Singh Chouhan</h1>
+                        <p class="hero-subtitle">
+                            Principal AI Architect building <span class="serif-italic">multi-agent operating systems</span>,
+                            frontier evaluation harnesses &amp; sovereign GPU infrastructure.
+                        </p>
+                        <p class="hero-lead">
+                            Founding Principal AI Architect at <strong>LEC AI Limited (London Export Corp Group)</strong>—architecting
+                            <strong>Donnie</strong> (distributed multi-agent OS with MCP substrate &amp; 4-layer memory),
+                            co-authoring <strong>Verdict</strong> (<a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener">arXiv:2610.20778</a>),
+                            and running hybrid Azure + on-premise 200G NVIDIA GPU clusters. Previously built Kubernetes agent-eval orchestration on a
+                            <strong>Google AI program</strong> and led a 10–15 engineer GenAI org at <strong>Capgemini Engineering</strong>.
+                        </p>
 
-        <!-- About / Identity Section -->
-        <section id="about" class="about">
-            <div class="container">
-                <h2 class="section-title">Technical Identity</h2>
-                <div class="about-content">
-                    <p>I bridge frontier AI research, IP creation, and hands-on systems engineering—designing cognitive AI operating systems, autonomous agent swarms, rigorous evaluation harnesses, and GPU-accelerated serving infrastructure that hold up in enterprise production.</p>
-                    <p>As the founding <strong>Principal AI Architect</strong> at <strong>LEC AI Limited (London Export Corp Group)</strong>, I built the in-house AI engineering function from zero across LEC AI, LEC Robotics, and LEC Beverages—architecting <strong><a href="https://www.lecai.ai/" target="_blank" rel="noopener">Donnie</a></strong>, shipping <strong>Bishop</strong>, <strong>DOM</strong>, and <strong>Scout</strong>, publishing <strong><a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener">Verdict (arXiv:2610.20778)</a></strong>, authoring five patent-grade IP claims, and running a hybrid Azure + on-premise 4-node 200G NVIDIA GPU cluster serving <code>vLLM</code>.</p>
-                    <p>Previously, as a <strong>Senior AI Consultant (Agentic AI)</strong> on a <strong>Google AI program</strong> via Turing in London, I architected containerized Kubernetes evaluation harnesses and LLM-as-Judge telemetry pipelines benchmarking multi-turn agents across Gemini, OpenAI, and Anthropic models. Earlier at <strong>Capgemini Engineering</strong>, I led 10–15 AI engineers building a cloud-native GenAI training &amp; serving platform, showcasing enterprise AI and edge robotics at <strong>CES 2025</strong> and <strong>NRF</strong>, and receiving the <strong>2024 Annual Engineering Excellence Award</strong>.</p>
+                        <div class="hero-actions">
+                            <a href="#work" class="btn btn-primary">
+                                Explore Systems <i class="fas fa-arrow-down" style="font-size: 0.78rem;"></i>
+                            </a>
+                            <a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener" class="btn btn-secondary">
+                                <i class="fas fa-book-open"></i> Verdict Paper
+                            </a>
+                            <a href="Avdhesh_Chouhan_Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+                                <i class="fas fa-download"></i> Resume PDF
+                            </a>
+                        </div>
 
-                    <div class="scope-grid">
-                        <div class="scope-item">
-                            <h3>Agentic Systems &amp; MCP</h3>
-                            <p>Closed-loop Conductor planners, autonomous agent swarms, MCP-native tool substrates, and granular runtime permission guardrails.</p>
-                        </div>
-                        <div class="scope-item">
-                            <h3>Memory &amp; Evaluations</h3>
-                            <p>4-layer organizational memory (Vector DB, Neo4j KG, Redis), Causal Intelligence Graphs, K8s parallel evals, and LLM-as-Judge telemetry.</p>
-                        </div>
-                        <div class="scope-item">
-                            <h3>Hybrid GPU &amp; Serving</h3>
-                            <p>On-prem 200G NVIDIA GPU clusters, vLLM, TensorRT-LLM, Triton, DeepSpeed/FSDP distributed training, and Jetson/Snapdragon edge AI.</p>
-                        </div>
-                        <div class="scope-item">
-                            <h3>0-to-1 Delivery &amp; IP</h3>
-                            <p>Founding AI architecture, 5 patent-grade IP claims, published arXiv research, AI-assisted SDLC (Claude Code), and C-suite advisory.</p>
+                        <div class="hero-links-inline">
+                            <a href="https://github.com/rarenicks" target="_blank" rel="noopener"><i class="fab fa-github"></i> github.com/rarenicks</a>
+                            <a href="https://www.linkedin.com/in/avdheshchouhan/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> linkedin/in/avdheshchouhan</a>
+                            <a href="https://github.com/LEC-AI/verdict" target="_blank" rel="noopener"><i class="fas fa-code-branch"></i> LEC-AI/verdict</a>
                         </div>
                     </div>
-                </div>
-            </div>
-            <a href="#domains" class="scroll-down-btn" aria-label="Scroll to Domains">
-                <i class="fas fa-chevron-down"></i>
-            </a>
-        </section>
 
-        <!-- Technical Domains Section -->
-        <section id="domains" class="domains">
-            <div class="container">
-                <h2 class="section-title">Technical Domains</h2>
-                <div class="domain-grid">
-                    <div class="domain-card">
-                        <h3>Agentic AI &amp; Frontier LLMs</h3>
-                        <p>Production multi-agent orchestration, memory, and rigorous evaluation.</p>
-                        <ul>
-                            <li><strong>Agentic Architecture:</strong> Autonomous Swarms, Conductor Planning, MCP Servers, Runtime Guardrails, Recursive Self-Improvement</li>
-                            <li><strong>Memory &amp; Knowledge:</strong> 4-Layer Memory, Neo4j Knowledge Graphs, Causal Intelligence Graphs, Graph RAG, FAISS/Chroma, Redis</li>
-                            <li><strong>Models &amp; Evals:</strong> Automated Evals, LLM-as-Judge, Fine-Tuning (LoRA/QLoRA/PEFT/RL), Tabular Foundation Models, VLM Automation</li>
-                        </ul>
-                    </div>
-
-                    <div class="domain-card">
-                        <h3>AI Infra, Serving &amp; Edge</h3>
-                        <p>High-throughput training and inference from multi-node clusters to edge silicon.</p>
-                        <ul>
-                            <li><strong>Serving &amp; Training:</strong> vLLM, TensorRT-LLM, Triton Inference Server, DeepSpeed, FSDP, Megatron-LM</li>
-                            <li><strong>Compute &amp; Clusters:</strong> Hybrid Cloud + 200G QSFP NVIDIA GPU Clusters (DGX, CUDA, NCCL), Kubernetes (EKS/GKE/AKS, Ray)</li>
-                            <li><strong>Edge &amp; Robotics:</strong> NVIDIA Jetson, Qualcomm Snapdragon (SNPE), ONNX, YOLOv8, Quantized Multilingual ASR/TTS</li>
-                        </ul>
-                    </div>
-
-                    <div class="domain-card">
-                        <h3>Backend, Cloud &amp; Governance</h3>
-                        <p>Deterministic control planes, observability, and enterprise scale.</p>
-                        <ul>
-                            <li><strong>Languages &amp; Services:</strong> Python, C++, Rust, FastAPI, Async Microservices, REST APIs, Docker, CI/CD</li>
-                            <li><strong>Cloud &amp; Data:</strong> Azure (Synapse, Data Factory, Container Apps, ADLS), AWS, GCP (BigQuery, Protobuf Execution-Trace Telemetry)</li>
-                            <li><strong>Leadership &amp; SDLC:</strong> 0-to-1 Platform Architecture, AI-Assisted SDLC (Claude Code), IP Strategy, Mentoring 15+ Engineers</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <a href="#publications" class="scroll-down-btn" aria-label="Scroll to Publications">
-                <i class="fas fa-chevron-down"></i>
-            </a>
-        </section>
-
-        <!-- Research & Publications Section -->
-        <section id="publications" class="projects"
-            style="padding-bottom: 2rem; background-color: var(--bg-secondary);">
-            <div class="container">
-                <h2 class="section-title">Research &amp; Publications</h2>
-
-                <!-- Research Paper: Verdict -->
-                <article class="project-card" style="border-color: var(--accent-primary);">
-                    <div class="project-header">
-                        <div>
-                            <h3>Verdict: Encode Once, Decide Many</h3>
-                            <p>Avdhesh Singh Chouhan &amp; Jack Perry · arXiv:2610.20778 (Oct 2026) · Open-Source Release</p>
+                    <div class="portrait-card">
+                        <div class="portrait-frame">
+                            <img src="assets/Avdhesh-Image.png" alt="Avdhesh Singh Chouhan — Principal AI Architect">
                         </div>
-                        <div class="project-actions">
-                            <a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener" class="btn btn-primary"
-                                style="font-size: 0.8rem;">Read on arXiv</a>
-                            <a href="https://github.com/LEC-AI/verdict" target="_blank" rel="noopener" class="btn btn-outline"
-                                style="font-size: 0.8rem;">GitHub Code</a>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>The Problem</h4>
-                            <p>Automating organizational workflows requires answering many small, typed decisions about one shared state (e.g., an email, ticket, invoice, or agent trace) with calibrated probabilities reliable enough for autonomous execution. Standard cross-encoders re-encode the input once per question.</p>
-
-                            <h4>Architecture (Verdict-MQ)</h4>
-                            <p>Introduced <strong>Verdict-MQ</strong>, an open 395M ModernBERT-based encoder that reads a case once and answers all typed questions (<code>choice</code>, <code>noul</code>, <code>score</code>) in a single pass. A structured attention mask guarantees state-question independence, eliminates cross-question interference, and enforces option-order invariance by construction.</p>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Contributions</h4>
-                            <div class="tech-stack" style="margin-top: 0;">
-                                <span class="tech-tag">Structured Attention Masks</span>
-                                <span class="tech-tag">ModernBERT (395M)</span>
-                                <span class="tech-tag">Calibrated Decisions</span>
-                                <span class="tech-tag">Order Invariance</span>
-                                <span class="tech-tag">Open Research</span>
+                        <div class="portrait-meta">
+                            <div class="meta-tile">
+                                <span class="meta-tile-label">Current Role</span>
+                                <span class="meta-tile-val">Principal AI Architect</span>
                             </div>
+                            <div class="meta-tile">
+                                <span class="meta-tile-label">Organization</span>
+                                <span class="meta-tile-val">LEC AI · London</span>
+                            </div>
+                            <div class="meta-tile">
+                                <span class="meta-tile-label">Focus</span>
+                                <span class="meta-tile-val">Agents · MCP · Evals</span>
+                            </div>
+                            <div class="meta-tile">
+                                <span class="meta-tile-label">Recognition</span>
+                                <span class="meta-tile-val">2024 Excellence Award</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-                            <h4 class="mt-4">Results &amp; Impact</h4>
-                            <p class="project-impact"><strong>Outperforms Specialist Baselines:</strong> On the typed-decisions benchmark, 395M Verdict-MQ matches soft gold labels significantly better than the released 421M specialist baseline across all five fresh seeds—while cutting multi-question encoding overhead to a single pass.</p>
+                <!-- Key Metrics Ribbon -->
+                <div class="metrics-ribbon">
+                    <div class="metric-cell">
+                        <span class="metric-num">10<span>+</span> yrs</span>
+                        <span class="metric-label">Production AI, ML &amp; distributed systems engineering</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-num">5 <span>IP</span></span>
+                        <span class="metric-label">Patent-grade claims across memory &amp; causal graphs</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-num">395<span>M</span></span>
+                        <span class="metric-label">Verdict-MQ open encoder (arXiv:2610.20778)</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-num">200<span>G</span></span>
+                        <span class="metric-label">4-node private NVIDIA GPU cluster running vLLM</span>
+                    </div>
+                    <div class="metric-cell">
+                        <span class="metric-num">15<span>+</span></span>
+                        <span class="metric-label">AI engineers hired, led &amp; mentored to production</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research & Publications -->
+        <section class="section section-alt" id="research">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">01 / Research &amp; Publications</span>
+                        <h2 class="section-title">Published Work &amp; Open Code</h2>
+                    </div>
+                    <p class="section-desc">
+                        Bridging empirical architecture research and deployable decision layers for autonomous enterprise software.
+                    </p>
+                </div>
+
+                <article class="research-feature">
+                    <div class="research-top">
+                        <div>
+                            <div class="badge-row">
+                                <span class="badge badge-warm">arXiv:2610.20778</span>
+                                <span class="badge badge-blue">Open-Source Implementation</span>
+                                <span class="badge badge-green">Oct 2026</span>
+                            </div>
+                            <h3 class="research-title">Verdict: Encode Once, Decide Many</h3>
+                            <p class="research-authors">Avdhesh Singh Chouhan &amp; Jack Perry · LEC AI Research</p>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                                <i class="fas fa-external-link-alt"></i> Read Paper
+                            </a>
+                            <a href="https://github.com/LEC-AI/verdict" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                                <i class="fab fa-github"></i> LEC-AI/verdict
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="research-body">
+                        <div class="research-copy">
+                            <p>
+                                Automating organizational work requires answering many small, <strong>typed questions</strong> about one piece of state
+                                (an email, ticket, invoice, or agent trace) with calibrated probabilities accurate enough to act autonomously above a threshold
+                                and escalate below it. Standard cross-encoders re-encode the entire input once per question.
+                            </p>
+                            <p>
+                                <strong>Verdict-MQ</strong> is an open 395M ModernBERT-based encoder that reads a case <em>once</em> and answers all typed questions
+                                (<code>choice</code>, <code>noul</code>, <code>score</code>) in a single forward pass. A structured attention mask guarantees—by construction—that
+                                state encoding is independent of questions, questions cannot leak into each other, and option ordering never biases the decision.
+                            </p>
+                            <p>
+                                On the typed-decisions benchmark, 395M Verdict-MQ outperforms the released 421M specialist baseline across all five fresh seeds
+                                while eliminating N× redundant input encoding.
+                            </p>
+                            <div class="tag-list">
+                                <span class="tag">ModernBERT (395M)</span>
+                                <span class="tag">Structured Attention Mask</span>
+                                <span class="tag">Order-Invariant Decisions</span>
+                                <span class="tag">Calibrated Routing</span>
+                                <span class="tag">PyTorch</span>
+                            </div>
+                        </div>
+
+                        <!-- Inline SVG Architecture Diagram -->
+                        <div class="diagram-box">
+                            <svg viewBox="0 0 460 245" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Verdict-MQ single-pass structured attention architecture">
+                                <defs>
+                                    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#e2956b" />
+                                    </marker>
+                                    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#60a5fa" />
+                                    </marker>
+                                </defs>
+                                <!-- Shared State Input -->
+                                <rect x="16" y="18" width="428" height="44" rx="8" fill="#12161f" stroke="#60a5fa" stroke-width="1.2"/>
+                                <text x="230" y="37" fill="#f3f4f6" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Shared Case State (Encoded Once)</text>
+                                <text x="230" y="53" fill="#9ca3af" font-family="JetBrains Mono, monospace" font-size="9.5" text-anchor="middle">Email / Invoice / Ticket / Agent Execution Trace</text>
+
+                                <!-- Structured Attention Block -->
+                                <line x1="230" y1="62" x2="230" y2="86" stroke="#60a5fa" stroke-width="1.4" marker-end="url(#arrB)"/>
+                                <rect x="36" y="88" width="388" height="54" rx="8" fill="#181d29" stroke="#e2956b" stroke-width="1.3"/>
+                                <text x="230" y="110" fill="#f6c4a6" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Verdict-MQ · Single-Pass Structured Attention Mask</text>
+                                <text x="230" y="128" fill="#a1a8b5" font-family="JetBrains Mono, monospace" font-size="9.3" text-anchor="middle">State ⊥ Questions · Qᵢ ⊥ Qⱼ (No Cross-Leak) · Option-Order Invariant</text>
+
+                                <!-- Arrows to parallel typed heads -->
+                                <line x1="100" y1="142" x2="80" y2="172" stroke="#e2956b" stroke-width="1.3" marker-end="url(#arr)"/>
+                                <line x1="230" y1="142" x2="230" y2="172" stroke="#e2956b" stroke-width="1.3" marker-end="url(#arr)"/>
+                                <line x1="360" y1="142" x2="380" y2="172" stroke="#e2956b" stroke-width="1.3" marker-end="url(#arr)"/>
+
+                                <!-- Typed Output Heads -->
+                                <rect x="16" y="176" width="128" height="52" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)"/>
+                                <text x="80" y="196" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" text-anchor="middle">Q1 · choice</text>
+                                <text x="80" y="214" fill="#a1a8b5" font-family="Inter, sans-serif" font-size="10" text-anchor="middle">Owner / Routing P(y)</text>
+
+                                <rect x="166" y="176" width="128" height="52" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)"/>
+                                <text x="230" y="196" fill="#60a5fa" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" text-anchor="middle">Q2 · noul</text>
+                                <text x="230" y="214" fill="#a1a8b5" font-family="Inter, sans-serif" font-size="10" text-anchor="middle">Needs Reply? (Y/N)</text>
+
+                                <rect x="316" y="176" width="128" height="52" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)"/>
+                                <text x="380" y="196" fill="#e2956b" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" text-anchor="middle">Q3 · score</text>
+                                <text x="380" y="214" fill="#a1a8b5" font-family="Inter, sans-serif" font-size="10" text-anchor="middle">Urgency Rubric (1–5)</text>
+                            </svg>
+                            <p class="diagram-caption">Figure 1 · Single forward pass replaces N separate cross-encoder calls with order-invariant typed heads.</p>
                         </div>
                     </div>
                 </article>
 
-                <!-- Book Publication -->
-                <article class="project-card" style="border-color: var(--accent-secondary);">
-                    <div class="project-header">
-                        <div>
-                            <h3>Co-Author: "AI: Thriving in a World with Smart Machines"</h3>
-                            <p>Global Expert Anthology · Chapter 5: "From Task-Bots to General-Purpose Robots"</p>
+                <div class="book-strip">
+                    <div>
+                        <div class="badge-row">
+                            <span class="badge badge-green">Published Book Co-Author</span>
+                            <span class="badge">Chapter 5 · Multimodal AI &amp; VLA Robotics</span>
                         </div>
-                        <a href="https://www.amazon.com/dp/B0G6P9GXJP" target="_blank" rel="noopener" class="btn btn-outline"
-                            style="font-size: 0.8rem;">View Book</a>
+                        <h3>AI: Thriving in a World with Smart Machines</h3>
+                        <p>Co-authored with 32 global AI practitioners. Authored <strong>Chapter 5: "From Task-Bots to General-Purpose Robots"</strong>, analyzing how Vision-Language-Action (VLA) models and RL are reshaping embodied autonomy.</p>
                     </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>The Book</h4>
-                            <p>Co-authored with 32 global AI practitioners exploring the convergence of frontier Generative AI, agentic systems, and embodied robotics.</p>
-
-                            <h4>My Contribution</h4>
-                            <p>Authored <strong>Chapter 5: "From Task-Bots to General-Purpose Robots"</strong>, analyzing how Multimodal AI and Vision-Language-Action (VLA) models are transforming industrial and commercial robotic autonomy.</p>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Topics</h4>
-                            <div class="tech-stack" style="margin-top: 0;">
-                                <span class="tech-tag"
-                                    style="background: rgba(63, 185, 80, 0.1); color: var(--accent-secondary);">Multimodal AI</span>
-                                <span class="tech-tag"
-                                    style="background: rgba(63, 185, 80, 0.1); color: var(--accent-secondary);">VLA &amp; Robotics</span>
-                                <span class="tech-tag"
-                                    style="background: rgba(63, 185, 80, 0.1); color: var(--accent-secondary);">Reinforcement Learning</span>
-                                <span class="tech-tag"
-                                    style="background: rgba(63, 185, 80, 0.1); color: var(--accent-secondary);">Embodied AI</span>
-                            </div>
-
-                            <h4 class="mt-4">Impact</h4>
-                            <p class="project-impact">Bridges frontier multimodal research and real-world robotics deployment for engineering and executive leaders.</p>
-                        </div>
-                    </div>
-                </article>
+                    <a href="https://www.amazon.com/dp/B0G6P9GXJP" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                        View on Amazon <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
             </div>
-            <a href="#projects" class="scroll-down-btn" aria-label="Scroll to Projects">
-                <i class="fas fa-chevron-down"></i>
-            </a>
         </section>
 
-        <!-- Flagship Projects Section -->
-        <section id="projects" class="projects">
+        <!-- Flagship Systems & Open Source -->
+        <section class="section" id="work">
             <div class="container">
-                <h2 class="section-title">Flagship Systems &amp; Open Source</h2>
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">02 / Systems &amp; Open Source</span>
+                        <h2 class="section-title">Production Architectures</h2>
+                    </div>
+                    <div class="filter-bar" role="tablist" aria-label="Filter projects">
+                        <button class="filter-pill active" data-filter="all">All</button>
+                        <button class="filter-pill" data-filter="agentic">Agentic OS</button>
+                        <button class="filter-pill" data-filter="evals">Evals &amp; Research</button>
+                        <button class="filter-pill" data-filter="infra">Infra &amp; Edge</button>
+                        <button class="filter-pill" data-filter="oss">Open Source</button>
+                    </div>
+                </div>
 
-                <!-- Project 1: Donnie AI OS -->
-                <article class="project-card">
-                    <div class="project-header">
+                <!-- Flagship Full-Width Showcase: Donnie -->
+                <article class="flagship-card" data-category="agentic infra">
+                    <div class="flagship-grid">
                         <div>
+                            <span class="work-org">LEC AI LIMITED · FLAGSHIP PLATFORM · 5 PATENT-GRADE IP CLAIMS</span>
                             <h3>Donnie — Distributed Multi-Agent AI Operating System</h3>
-                            <p>Enterprise organizational intelligence platform with Conductor planning, MCP substrate, 4-layer memory &amp; runtime guardrails.</p>
-                        </div>
-                        <a href="https://www.lecai.ai/" target="_blank" rel="noopener" class="btn btn-outline"
-                            style="font-size: 0.8rem;">LEC AI</a>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>The Challenge</h4>
-                            <p>Stateless LLM wrappers cannot safely execute multi-step enterprise workflows across live mail, CRM, finance, and codebases—and they lose institutional memory after every session.</p>
-
-                            <h4>Architecture &amp; Stack</h4>
-                            <p>Architected a distributed multi-agent OS around a central <strong>Conductor</strong> closed-loop reasoning planner, autonomous agent swarms with granular runtime permission guardrails, and an <strong>MCP-native integration substrate</strong> connecting email, calendar, Teams, CRM, finance, and autonomous coding pipelines.</p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">MCP</span>
-                                <span class="tech-tag">Multi-Agent Swarms</span>
-                                <span class="tech-tag">Neo4j KG</span>
-                                <span class="tech-tag">Redis</span>
-                                <span class="tech-tag">Vector DB</span>
-                                <span class="tech-tag">Python / FastAPI</span>
-                            </div>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Innovations</h4>
-                            <ul>
-                                <li><strong>4-Layer Memory &amp; Causal Intelligence Graph:</strong> Combines vector search, Neo4j knowledge graph, Redis working memory, persistent org memory, memory-as-a-model, and recursive self-improvement loops.</li>
-                                <li><strong>Runtime Governance:</strong> Deterministic permission boundaries and audit trails governing every tool call across operating entities.</li>
+                            <p class="work-desc" style="margin-top: 0.65rem;">
+                                An enterprise cognitive operating system turning disconnected tools and workflows into persistent, compounding organizational intelligence—built from zero as founding AI architect.
+                            </p>
+                            <ul class="work-points">
+                                <li><strong>Conductor &amp; Swarms:</strong> Central closed-loop reasoning planner dispatching autonomous agent swarms governed by granular runtime permission guardrails.</li>
+                                <li><strong>MCP-Native Substrate:</strong> Connects live enterprise email, calendar, Microsoft Teams, CRM, finance, and autonomous coding pipelines through uniform tool contracts.</li>
+                                <li><strong>4-Layer Memory &amp; Causal Graph:</strong> Unifies Vector DB, Neo4j Knowledge Graph, Redis working memory, persistent org memory, memory-as-a-model, and recursive self-improvement loops.</li>
                             </ul>
+                            <div class="tag-list" style="margin-bottom: 1.25rem;">
+                                <span class="tag">MCP Substrate</span>
+                                <span class="tag">Conductor Planner</span>
+                                <span class="tag">Neo4j Causal Graph</span>
+                                <span class="tag">Redis + Vector DB</span>
+                                <span class="tag">Runtime Guardrails</span>
+                                <span class="tag">FastAPI / Python</span>
+                            </div>
+                            <a href="https://www.lecai.ai/" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                                Visit LEC AI <i class="fas fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
 
-                            <h4 class="mt-4">Impact</h4>
-                            <p class="project-impact"><strong>5 Patent-Grade IP Claims:</strong> Core production AI operating system deployed across LEC AI, LEC Robotics, and LEC Beverages.</p>
+                        <!-- Inline SVG Donnie System Topology -->
+                        <div class="diagram-box">
+                            <svg viewBox="0 0 460 275" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Donnie Multi-Agent AI OS Topology">
+                                <!-- Top Layer: Conductor -->
+                                <rect x="115" y="12" width="230" height="44" rx="8" fill="#181d29" stroke="#e2956b" stroke-width="1.4"/>
+                                <text x="230" y="31" fill="#f6c4a6" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Conductor Closed-Loop Planner</text>
+                                <text x="230" y="46" fill="#a1a8b5" font-family="JetBrains Mono, monospace" font-size="9" text-anchor="middle">Task Graph · Policy · Self-Improvement</text>
+
+                                <!-- Connectors -->
+                                <line x1="175" y1="56" x2="115" y2="84" stroke="#60a5fa" stroke-width="1.2"/>
+                                <line x1="230" y1="56" x2="230" y2="84" stroke="#60a5fa" stroke-width="1.2"/>
+                                <line x1="285" y1="56" x2="345" y2="84" stroke="#60a5fa" stroke-width="1.2"/>
+
+                                <!-- Middle Layer: Swarms + Guardrails -->
+                                <rect x="18" y="84" width="134" height="48" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)"/>
+                                <text x="85" y="105" fill="#f3f4f6" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Autonomous Swarms</text>
+                                <text x="85" y="121" fill="#9ca3af" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle">Ops · CRM · Code · Eval</text>
+
+                                <rect x="163" y="84" width="134" height="48" rx="8" fill="#12161f" stroke="#34d399" stroke-width="1.2"/>
+                                <text x="230" y="105" fill="#6ee7b7" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Runtime Guardrails</text>
+                                <text x="230" y="121" fill="#9ca3af" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle">RBAC · Audit · Quotas</text>
+
+                                <rect x="308" y="84" width="134" height="48" rx="8" fill="#12161f" stroke="#60a5fa" stroke-width="1.2"/>
+                                <text x="375" y="105" fill="#93c5fd" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600" text-anchor="middle">MCP Tool Substrate</text>
+                                <text x="375" y="121" fill="#9ca3af" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle">Mail · Teams · Finance</text>
+
+                                <!-- Connectors down -->
+                                <line x1="115" y1="132" x2="115" y2="156" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                                <line x1="230" y1="132" x2="230" y2="156" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                                <line x1="345" y1="132" x2="345" y2="156" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+
+                                <!-- 4-Layer Memory Band -->
+                                <rect x="18" y="156" width="424" height="48" rx="8" fill="#141925" stroke="rgba(226,149,107,0.38)"/>
+                                <text x="230" y="175" fill="#f3f4f6" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="600" text-anchor="middle">4-Layer Memory &amp; Causal Intelligence Graph</text>
+                                <text x="230" y="192" fill="#a1a8b5" font-family="JetBrains Mono, monospace" font-size="8.8" text-anchor="middle">Vector DB  ·  Neo4j KG  ·  Redis Working Memory  ·  Org Memory-as-a-Model</text>
+
+                                <!-- Compute Foundation -->
+                                <line x1="230" y1="204" x2="230" y2="222" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                                <rect x="18" y="222" width="424" height="40" rx="8" fill="#0d1016" stroke="rgba(96,165,250,0.35)"/>
+                                <text x="230" y="240" fill="#93c5fd" font-family="Space Grotesk, sans-serif" font-size="10.8" font-weight="600" text-anchor="middle">Hybrid Azure + On-Prem 4-Node 200G NVIDIA GPU Cluster (vLLM)</text>
+                                <text x="230" y="254" fill="#6c7484" font-family="JetBrains Mono, monospace" font-size="8.5" text-anchor="middle">Automated Eval Suites · Frontier APIs + Sovereign Serving</text>
+                            </svg>
+                            <p class="diagram-caption">Figure 2 · Donnie execution architecture unifying Conductor planning, MCP tools, 4-layer memory &amp; private vLLM.</p>
                         </div>
                     </div>
                 </article>
 
-                <!-- Project 2: Bishop, DOM, Scout & Hybrid 200G GPU Cloud -->
-                <article class="project-card">
-                    <div class="project-header">
+                <!-- 2-Column Bento Grid -->
+                <div class="bento-grid">
+                    <!-- Card 1: Bishop, DOM, Scout & GPU Cloud -->
+                    <article class="work-card" data-category="agentic infra">
                         <div>
-                            <h3>Bishop, DOM, Scout &amp; Hybrid 200G NVIDIA GPU Cloud</h3>
-                            <p>In-house tabular foundation models, RL/VLM autonomous marketing, browser agents &amp; private vLLM cluster.</p>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>Models &amp; Products</h4>
-                            <p>Led architecture and SaaS productisation for <strong>Bishop</strong> (in-house tabular foundation model for demand forecasting &amp; geological prospectivity), <strong>DOM</strong> (closed-loop autonomous marketing combining CV, agent eval harnesses, RL loops &amp; agent-orchestrated video), and <strong>Scout</strong> (AI lead gen + VLM screen-capture browser automation extension).</p>
-
-                            <h4>Infrastructure</h4>
-                            <p>Engineered a hybrid cloud uniting Azure services with an on-premise <strong>4-node 200G QSFP NVIDIA GPU cluster</strong> running <code>vLLM</code>, automated evaluation suites, and agent-assisted build/test workflows.</p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">vLLM</span>
-                                <span class="tech-tag">200G GPU Cluster</span>
-                                <span class="tech-tag">Tabular FM</span>
-                                <span class="tech-tag">RL &amp; VLM</span>
-                                <span class="tech-tag">Azure</span>
-                                <span class="tech-tag">Automated Evals</span>
+                            <div class="work-head">
+                                <div>
+                                    <span class="work-org">LEC AI · MODELS, PRODUCTS &amp; INFRA</span>
+                                    <h3>Bishop, DOM, Scout &amp; 200G GPU Cloud</h3>
+                                </div>
                             </div>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Innovations</h4>
-                            <ul>
-                                <li><strong>Hybrid Private Serving:</strong> Sovereign low-latency inference on local multi-node GPUs seamlessly paired with frontier cloud APIs and automated eval gates.</li>
-                                <li><strong>Business Automation at Scale:</strong> Delivered CRM sales dashboards, FIFO stock visibility, invoice reconciliation, quoting, and robot-rental platforms across group companies.</li>
+                            <p class="work-desc">
+                                Full-stack AI productisation and sovereign inference cluster spanning LEC AI, LEC Robotics, and LEC Beverages.
+                            </p>
+                            <ul class="work-points">
+                                <li><strong>Bishop:</strong> In-house tabular foundation model applied to demand forecasting and geological prospectivity.</li>
+                                <li><strong>DOM &amp; Scout:</strong> Closed-loop autonomous marketing (CV + agent evals + RL loops + video) and VLM screen-capture browser automation.</li>
+                                <li><strong>Private GPU Cloud:</strong> Hybrid Azure + on-premise 4-node 200G QSFP NVIDIA GPU cluster running <code>vLLM</code> and automated eval harnesses.</li>
                             </ul>
-
-                            <h4 class="mt-4">Impact</h4>
-                            <p class="project-impact"><strong>Full-Stack Ownership:</strong> Scaled the AI engineering organization from hire #1 while shipping multi-product SaaS and internal platforms.</p>
                         </div>
-                    </div>
-                </article>
+                        <div class="tag-list">
+                            <span class="tag">Tabular FM</span>
+                            <span class="tag">vLLM</span>
+                            <span class="tag">200G QSFP GPUs</span>
+                            <span class="tag">RL &amp; VLM</span>
+                            <span class="tag">Azure</span>
+                        </div>
+                    </article>
 
-                <!-- Project 3: Claude DevFleet & Harnex -->
-                <article class="project-card">
-                    <div class="project-header">
+                    <!-- Card 2: Google AI Program Evals -->
+                    <article class="work-card" data-category="evals infra">
                         <div>
-                            <h3>Claude DevFleet &amp; Harnex — Multi-Agent Coding &amp; Rust Harnesses</h3>
-                            <p>Open-source agent orchestration platforms for parallel autonomous coding and async graph execution.</p>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://github.com/rarenicks/claude-devfleet" target="_blank" rel="noopener"
-                                class="btn btn-outline" style="font-size: 0.8rem;">DevFleet</a>
-                            <a href="https://github.com/rarenicks/harnex" target="_blank" rel="noopener"
-                                class="btn btn-outline" style="font-size: 0.8rem;">Harnex (Rust)</a>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>The Problem</h4>
-                            <p>Single-threaded coding assistants stall on multi-repo tasks, collide on shared working trees, and lack structured dependency dispatch or deterministic graph execution.</p>
-
-                            <h4>Architecture &amp; Stack</h4>
-                            <p><strong>Claude DevFleet</strong> dispatches parallel Claude Code agents into isolated git worktrees with MCP tools, sub-mission spawning, dependency-aware scheduling, and live SSE streaming. <strong>Harnex</strong> implements a high-performance agent harness on an async graph execution engine written in Rust.</p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">Claude Code SDK</span>
-                                <span class="tech-tag">MCP</span>
-                                <span class="tech-tag">Git Worktrees</span>
-                                <span class="tech-tag">Rust</span>
-                                <span class="tech-tag">Async Graph Engine</span>
-                                <span class="tech-tag">SSE / React 19</span>
+                            <div class="work-head">
+                                <div>
+                                    <span class="work-org">TURING · GOOGLE AI PROGRAM (LONDON)</span>
+                                    <h3>Multi-Turn Agent Evaluation Orchestrator</h3>
+                                </div>
                             </div>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Innovations</h4>
-                            <ul>
-                                <li><strong>Isolated Parallel Execution:</strong> Each coding agent works cleanly in its own git worktree and streams structured reports back to the coordinator.</li>
-                                <li><strong>Deterministic Control Plane:</strong> Separates LLM reasoning from graph scheduling, tool contracts, and mission verification.</li>
+                            <p class="work-desc">
+                                High-concurrency containerized benchmarking platform measuring multi-turn LLM agent reliability across Gemini, OpenAI, and Anthropic.
+                            </p>
+                            <ul class="work-points">
+                                <li><strong>Kubernetes Parallelism:</strong> Docker worker pool + queue orchestration benchmarking agent latency and accuracy under heavy concurrency.</li>
+                                <li><strong>State-Delta LLM-as-Judge:</strong> Automated raters evaluating execution traces, tool calls, and environment state transitions.</li>
+                                <li><strong>GCP Telemetry:</strong> BigQuery + Protobuf observability and Workspace API dataset validation pipelines.</li>
                             </ul>
-
-                            <h4 class="mt-4">Impact</h4>
-                            <p class="project-impact"><strong>AI-Assisted SDLC:</strong> Powers continuous multi-agent development workflows and open-source agent harness engineering.</p>
                         </div>
-                    </div>
-                </article>
+                        <div class="tag-list">
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">Docker Workers</span>
+                            <span class="tag">LLM-as-Judge</span>
+                            <span class="tag">BigQuery</span>
+                            <span class="tag">Protobuf</span>
+                        </div>
+                    </article>
 
-                <!-- Project 4: Multi-Turn Agent Evaluation Harness -->
-                <article class="project-card">
-                    <div class="project-header">
+                    <!-- Card 3: Claude DevFleet & Harnex -->
+                    <article class="work-card" data-category="agentic oss">
                         <div>
-                            <h3>Multi-Turn Agent Evaluation &amp; Telemetry Orchestrator</h3>
-                            <p>Containerized Kubernetes benchmarking harness across Gemini, OpenAI, and Anthropic models (Google AI Program).</p>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>The Problem</h4>
-                            <p>Evaluating multi-turn tool-using agents across frontier model families requires reproducible sandboxed environments, high concurrency, and objective trajectory grading.</p>
-
-                            <h4>Architecture &amp; Stack</h4>
-                            <p>Built a Kubernetes-orchestrated parallel evaluation engine using Docker workers, queue-based scheduling, automated LLM-as-Judge auto-raters (analyzing execution traces and environment state deltas), and GCP BigQuery + Protobuf observability pipelines.</p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">Kubernetes</span>
-                                <span class="tech-tag">Docker Workers</span>
-                                <span class="tech-tag">LLM-as-Judge</span>
-                                <span class="tech-tag">GCP BigQuery</span>
-                                <span class="tech-tag">Protobuf</span>
-                                <span class="tech-tag">Gemini / Claude / GPT</span>
+                            <div class="work-head">
+                                <div>
+                                    <span class="work-org">OPEN SOURCE · AGENTIC SDLC &amp; RUST</span>
+                                    <h3>Claude DevFleet &amp; Harnex</h3>
+                                </div>
+                                <div class="card-links">
+                                    <a href="https://github.com/rarenicks/claude-devfleet" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">DevFleet</a>
+                                    <a href="https://github.com/rarenicks/harnex" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Harnex</a>
+                                </div>
                             </div>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Innovations</h4>
-                            <ul>
-                                <li><strong>State-Delta Grading:</strong> Automated failure analysis verifying real environment state changes alongside reasoning traces and tool calls.</li>
-                                <li><strong>Dataset Integrity:</strong> End-to-end validation and delivery pipelines integrating GCP and Workspace APIs across agent training and eval cycles.</li>
+                            <p class="work-desc">
+                                Open-source multi-agent coding orchestration and a Rust async graph execution harness built for deterministic agent control.
+                            </p>
+                            <ul class="work-points">
+                                <li><strong>Claude DevFleet:</strong> Dispatches parallel Claude Code agents in isolated git worktrees with MCP tools, sub-mission spawning, and live SSE streaming.</li>
+                                <li><strong>Harnex (Rust):</strong> Lightweight, high-throughput agent harness built directly on an asynchronous graph execution engine.</li>
                             </ul>
-
-                            <h4 class="mt-4">Impact</h4>
-                            <p class="project-impact"><strong>Frontier Benchmarking:</strong> Delivered reproducible high-throughput agent evaluation telemetry for a Google AI program in London.</p>
                         </div>
-                    </div>
-                </article>
+                        <div class="tag-list">
+                            <span class="tag">Claude Code SDK</span>
+                            <span class="tag">Git Worktrees</span>
+                            <span class="tag">MCP</span>
+                            <span class="tag">Rust</span>
+                            <span class="tag">SSE / React 19</span>
+                        </div>
+                    </article>
 
-                <!-- Project 5: Semantic Sentinel & AIClient -->
-                <article class="project-card">
-                    <div class="project-header">
+                    <!-- Card 4: Semantic Sentinel & AIClient -->
+                    <article class="work-card" data-category="oss infra">
                         <div>
-                            <h3>Semantic Sentinel &amp; AIClient — LLM Security Proxy &amp; Unified SDK</h3>
-                            <p>Open-source FastAPI security middleware (PII redaction, prompt-injection defense) and multi-provider Python LLM client.</p>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://github.com/rarenicks/semantic-sentinel" target="_blank" rel="noopener"
-                                class="btn btn-outline" style="font-size: 0.8rem;">Semantic Sentinel</a>
-                            <a href="https://github.com/rarenicks/aiclient-llm" target="_blank" rel="noopener"
-                                class="btn btn-outline" style="font-size: 0.8rem;">AIClient</a>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>The Problem</h4>
-                            <p>Enterprise AI teams need a clean security boundary to block prompt injection and redact PII before prompts reach models—plus provider-agnostic APIs to avoid SDK lock-in.</p>
-
-                            <h4>Architecture &amp; Stack</h4>
-                            <p><strong>Semantic Sentinel</strong> (published on PyPI) runs as a Docker gateway or Python library providing real-time PII redaction, prompt-injection blocking, and policy enforcement. <strong>AIClient</strong> normalizes streaming, tool calling, and agentic workflows across OpenAI, Anthropic, and Gemini.</p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">Python</span>
-                                <span class="tech-tag">FastAPI</span>
-                                <span class="tech-tag">PyPI</span>
-                                <span class="tech-tag">PII Redaction</span>
-                                <span class="tech-tag">Prompt Security</span>
-                                <span class="tech-tag">Docker</span>
+                            <div class="work-head">
+                                <div>
+                                    <span class="work-org">OPEN SOURCE · PYPI SECURITY &amp; SDK</span>
+                                    <h3>Semantic Sentinel &amp; AIClient</h3>
+                                </div>
+                                <div class="card-links">
+                                    <a href="https://github.com/rarenicks/semantic-sentinel" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Sentinel</a>
+                                    <a href="https://github.com/rarenicks/aiclient-llm" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">AIClient</a>
+                                </div>
                             </div>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Innovations</h4>
-                            <ul>
-                                <li><strong>Defense in Depth:</strong> Enforces deterministic security policies and compliance guardrails at the LLM request/response boundary.</li>
-                                <li><strong>Zero Lock-In:</strong> Unified multi-provider client simplifying cross-model evaluation and failover.</li>
+                            <p class="work-desc">
+                                Production security firewall for local/cloud LLMs paired with a clean provider-agnostic Python client for streaming and tool calling.
+                            </p>
+                            <ul class="work-points">
+                                <li><strong>Semantic Sentinel (PyPI):</strong> FastAPI middleware &amp; Docker proxy providing real-time PII redaction, prompt-injection defense, and policy enforcement.</li>
+                                <li><strong>AIClient:</strong> Unified interface across OpenAI, Anthropic, and Gemini eliminating SDK lock-in for cross-model evaluation.</li>
                             </ul>
-
-                            <h4 class="mt-4">Impact</h4>
-                            <p class="project-impact"><strong>Open Source:</strong> Reusable security and abstraction primitives adopted across enterprise and local LLM deployments.</p>
                         </div>
-                    </div>
-                </article>
+                        <div class="tag-list">
+                            <span class="tag">Python / FastAPI</span>
+                            <span class="tag">PyPI</span>
+                            <span class="tag">PII Redaction</span>
+                            <span class="tag">Prompt Firewall</span>
+                            <span class="tag">Multi-Provider SDK</span>
+                        </div>
+                    </article>
 
-                <!-- Project 6: Enterprise GenAI Platform, Telecom Digital Twin & CES 2025 -->
-                <article class="project-card">
-                    <div class="project-header">
+                    <!-- Card 5: Capgemini Enterprise Platform & CES 2025 -->
+                    <article class="work-card" data-category="infra agentic">
                         <div>
-                            <h3>Enterprise GenAI Platform, Telecom Digital Twin &amp; CES 2025 Robotics</h3>
-                            <p>Distributed GPU training/serving accelerator, multi-agent RAN optimization, and quantized edge robotics showcase.</p>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>Enterprise Platforms Delivered</h4>
-                            <p>Architected a cloud-native GenAI platform automating distributed training (<code>DeepSpeed</code>/<code>FSDP</code>), quantization, and <code>TensorRT-LLM</code> / <code>vLLM</code> serving on Kubernetes GPU clusters, plus an Azure-native <strong>Multi-Agent Telecom Digital Twin</strong> (Ericsson use case) for real-time RAN/core fault prediction and "what-if" optimization.</p>
-
-                            <h4>Medical AI &amp; CES 2025 Edge Showcase</h4>
-                            <p>Delivered agentic RAG + Knowledge Graph log diagnostics paired with Vision Transformer (ViT) frame regression detection for medical surgical devices, and built a quantized <strong>YOLOv8 + on-device multilingual ASR/TTS</strong> edge robotics demo on Qualcomm Snapdragon showcased at <strong>CES 2025</strong>.</p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">DeepSpeed / FSDP</span>
-                                <span class="tech-tag">TensorRT-LLM</span>
-                                <span class="tech-tag">Azure Digital Twins</span>
-                                <span class="tech-tag">LangGraph</span>
-                                <span class="tech-tag">Snapdragon SNPE</span>
-                                <span class="tech-tag">YOLOv8 / ViT</span>
+                            <div class="work-head">
+                                <div>
+                                    <span class="work-org">CAPGEMINI ENGINEERING · 2024 EXCELLENCE AWARD</span>
+                                    <h3>Enterprise GenAI Platform, Telecom Digital Twin &amp; CES 2025</h3>
+                                </div>
                             </div>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Highlights</h4>
-                            <ul>
-                                <li><strong>Cloud-to-Edge Lifecycle:</strong> Unified private-cloud GPU clusters with quantized edge deployment on NVIDIA Jetson and Qualcomm Snapdragon.</li>
-                                <li><strong>Global Recognition:</strong> Showcased at CES 2025, NRF, and CG Powerplay; awarded Capgemini's 2024 Annual Engineering Excellence Award.</li>
+                            <p class="work-desc">
+                                Cloud-to-edge AI lifecycle accelerator, multi-agent telecom operations, medical diagnostics, and quantized edge robotics.
+                            </p>
+                            <ul class="work-points">
+                                <li><strong>Training &amp; Serving Accelerator:</strong> Automated DeepSpeed/FSDP fine-tuning, quantization, and TensorRT-LLM / Triton serving on K8s GPU clusters.</li>
+                                <li><strong>Ericsson Multi-Agent Digital Twin:</strong> Azure OpenAI + Digital Twins collaborative agents for live RAN fault analysis and "what-if" simulation.</li>
+                                <li><strong>Medical &amp; CES 2025 Robotics:</strong> Surgical device agentic RAG + ViT frame regression engine; Snapdragon YOLOv8 + multilingual ASR/TTS showcase.</li>
                             </ul>
-
-                            <h4 class="mt-4">Impact</h4>
-                            <p class="project-impact"><strong>Team Leadership:</strong> Led and mentored 10–15 AI engineers shipping production systems for global telecom, healthcare, and industrial clients.</p>
                         </div>
-                    </div>
-                </article>
+                        <div class="tag-list">
+                            <span class="tag">DeepSpeed / FSDP</span>
+                            <span class="tag">TensorRT-LLM</span>
+                            <span class="tag">Azure Digital Twins</span>
+                            <span class="tag">Snapdragon SNPE</span>
+                            <span class="tag">YOLOv8 / ViT</span>
+                        </div>
+                    </article>
 
-                <!-- Project 7: Infinite Context Local RAG & GCP Agentic Knowledge Pipeline -->
-                <article class="project-card">
-                    <div class="project-header">
+                    <!-- Card 6: MLX Infinite Memory & GCP Pipeline -->
+                    <article class="work-card" data-category="oss evals">
                         <div>
-                            <h3>MLX Infinite Memory Chat &amp; GCP Agentic Knowledge Pipeline</h3>
-                            <p>Offline infinite-context Apple Silicon RAG engine and production-grade Gemini knowledge microservice on Google Cloud.</p>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://github.com/rarenicks/mlx-infinite-memory-chat" target="_blank" rel="noopener"
-                                class="btn btn-outline" style="font-size: 0.8rem;">MLX Chat</a>
-                            <a href="https://github.com/rarenicks/GCP-Agentic-Knowledge-Pipeline" target="_blank" rel="noopener"
-                                class="btn btn-outline" style="font-size: 0.8rem;">GCP Pipeline</a>
-                        </div>
-                    </div>
-                    <div class="project-body">
-                        <div class="project-left">
-                            <h4>Architecture &amp; Stack</h4>
-                            <p><strong>MLX Infinite Memory Chat</strong> combines Apple MLX local inference with hybrid ChromaDB RAG + recursive summarization for 100% offline unlimited-length conversations. <strong>GCP Agentic Knowledge Pipeline</strong> deploys a containerized FastAPI + Gemini retrieval service with full CI/CD and observability on Cloud Run.</p>
-                            <div class="tech-stack">
-                                <span class="tech-tag">Apple MLX</span>
-                                <span class="tech-tag">ChromaDB</span>
-                                <span class="tech-tag">Google Cloud Run</span>
-                                <span class="tech-tag">Gemini</span>
-                                <span class="tech-tag">FastAPI</span>
+                            <div class="work-head">
+                                <div>
+                                    <span class="work-org">OPEN SOURCE · APPLE SILICON &amp; CLOUD RUN</span>
+                                    <h3>MLX Infinite Memory &amp; GCP Knowledge Pipeline</h3>
+                                </div>
+                                <div class="card-links">
+                                    <a href="https://github.com/rarenicks/mlx-infinite-memory-chat" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">MLX Chat</a>
+                                    <a href="https://github.com/rarenicks/GCP-Agentic-Knowledge-Pipeline" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">GCP Repo</a>
+                                </div>
                             </div>
-                        </div>
-                        <div class="project-right">
-                            <h4>Key Innovations</h4>
-                            <ul>
-                                <li><strong>Tiered Local Memory:</strong> Splits short-term RAM context and long-term vector memory for unbounded local sessions on Apple Silicon.</li>
-                                <li><strong>Production Cloud Retrieval:</strong> Heterogeneous document ingestion (PDF, MD, TXT) with structured telemetry and automated pipelines.</li>
+                            <p class="work-desc">
+                                100% offline unlimited-context local inference on Apple Silicon alongside a production Gemini retrieval microservice on Google Cloud.
+                            </p>
+                            <ul class="work-points">
+                                <li><strong>MLX Infinite Memory Chat:</strong> Hybrid ChromaDB RAG + recursive summarization compressing long sessions into tiered RAM + vector memory.</li>
+                                <li><strong>GCP Agentic Knowledge Pipeline:</strong> Containerized FastAPI + Gemini retrieval service with heterogeneous document ingestion and full CI/CD.</li>
                             </ul>
                         </div>
-                    </div>
-                </article>
-            </div>
-            <a href="#experience" class="scroll-down-btn" aria-label="Scroll to Experience">
-                <i class="fas fa-chevron-down"></i>
-            </a>
-        </section>
-
-        <!-- Professional Experience Section -->
-        <section id="experience" class="about" style="background-color: var(--bg-secondary);">
-            <div class="container">
-                <h2 class="section-title">Professional Experience</h2>
-                <div class="experience-timeline">
-                    <div class="experience-item">
-                        <div class="exp-header">
-                            <h3>Principal AI Architect</h3>
-                            <span class="exp-date">Feb 2026 – Present</span>
+                        <div class="tag-list">
+                            <span class="tag">Apple MLX</span>
+                            <span class="tag">ChromaDB</span>
+                            <span class="tag">Google Cloud Run</span>
+                            <span class="tag">Gemini</span>
+                            <span class="tag">Docker / CI/CD</span>
                         </div>
-                        <h4 class="text-accent">LEC AI Limited (London Export Corp Group) · London, UK</h4>
-                        <ul class="exp-bullets">
-                            <li>Founding AI hire owning end-to-end AI strategy, multi-agent platform architecture, production delivery, and hiring across LEC AI, LEC Robotics, and LEC Beverages.</li>
-                            <li>Architected <strong><a href="https://www.lecai.ai/" target="_blank" rel="noopener">Donnie</a></strong>—a distributed multi-agent AI OS featuring a central Conductor closed-loop planner, autonomous agent swarms with granular runtime permission guardrails, and an MCP-native integration substrate across email, calendar, Teams, CRM, finance, and autonomous coding pipelines.</li>
-                            <li>Engineered a 4-layer memory architecture (Vector DB, Neo4j Knowledge Graph, Redis working memory, persistent org memory) paired with a Causal Intelligence Graph and recursive self-improvement loops; authored <strong>5 patent-grade IP claims</strong>.</li>
-                            <li>Led architecture and SaaS productisation for <strong>Bishop</strong> (tabular FM), <strong>DOM</strong> (closed-loop RL + VLM autonomous marketing), <strong>Scout</strong> (AI lead gen + VLM browser automation), and co-authored <strong><a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener">Verdict (arXiv:2610.20778)</a></strong>.</li>
-                            <li>Designed hybrid Azure + on-premise 4-node 200G NVIDIA GPU cluster running <code>vLLM</code>, automated evaluation suites, and agent-assisted SDLC workflows.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-item">
-                        <div class="exp-header">
-                            <h3>Senior AI Consultant — Agentic AI</h3>
-                            <span class="exp-date">Oct 2025 – Jan 2026</span>
-                        </div>
-                        <h4 class="text-accent">Turing Inc (Google AI Program) · London, UK</h4>
-                        <ul class="exp-bullets">
-                            <li>Designed and implemented a scalable agentic evaluation orchestration layer for a Google AI program, enabling high-throughput benchmarking of multi-turn LLM agents across Gemini, OpenAI, and Anthropic models.</li>
-                            <li>Built a containerized, parallel evaluation framework on Kubernetes using Docker workers and queue-based orchestration for high-concurrency latency and reliability benchmarking.</li>
-                            <li>Developed automated LLM-as-Judge auto-rating systems analyzing execution traces and environment state deltas, paired with GCP BigQuery and Protobuf observability pipelines.</li>
-                            <li>Delivered end-to-end dataset validation and delivery pipelines integrating GCP and Workspace APIs across the full agent development lifecycle.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-item">
-                        <div class="exp-header">
-                            <h3>Lead AI Engineer</h3>
-                            <span class="exp-date">Jun 2022 – Oct 2025</span>
-                        </div>
-                        <h4 class="text-accent">Capgemini Engineering · Bangalore, India</h4>
-                        <ul class="exp-bullets">
-                            <li>Architected an in-house GenAI platform accelerator automating distributed training (DeepSpeed/FSDP), quantization, and high-throughput serving (TensorRT-LLM) on Kubernetes GPU clusters across AWS, GCP, Azure, NVIDIA Jetson, and Qualcomm Snapdragon.</li>
-                            <li>Trained and fine-tuned domain-specific SLMs across pretraining, SFT, and alignment, and shipped production multi-agent, RAG, and multimodal systems (including an Azure OpenAI multi-agent telecom Digital Twin).</li>
-                            <li>Collaborated with C-suite executives and product leads to shape AI roadmaps and spearheaded global GenAI &amp; edge robotics showcases at <strong>CES 2025</strong>, <strong>NRF</strong>, and <strong>CG Powerplay</strong>.</li>
-                            <li>Led and mentored a 10–15 member AI engineering team across LLM, SLM, CV, and MLOps; recipient of Capgemini's <strong>2024 Annual Engineering Excellence Award</strong>.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-item">
-                        <div class="exp-header">
-                            <h3>AI/ML Engineer</h3>
-                            <span class="exp-date">Sep 2019 – May 2022</span>
-                        </div>
-                        <h4 class="text-accent">ConnectWise Inc · Pune, India</h4>
-                        <ul class="exp-bullets">
-                            <li>Managed cloud infrastructure for an enterprise data backup and recovery platform and built scalable low-latency ML microservices.</li>
-                            <li>Partnered with internal engineering and support teams to deliver anomaly detection and fault prediction POCs and production telemetry pipelines.</li>
-                        </ul>
-                    </div>
-                    <div class="experience-item">
-                        <div class="exp-header">
-                            <h3>Software Engineer</h3>
-                            <span class="exp-date">Jul 2017 – Aug 2019</span>
-                        </div>
-                        <h4 class="text-accent">Calsoft Inc · Pune, India</h4>
-                        <ul class="exp-bullets">
-                            <li>Built Python data collection engines and RESTful integrations across compute, storage, networking, and virtualization layers for containerized IaaS platforms and ML benchmarking environments.</li>
-                        </ul>
-                    </div>
+                    </article>
                 </div>
             </div>
-            <a href="#education" class="scroll-down-btn" aria-label="Scroll to Education">
-                <i class="fas fa-chevron-down"></i>
-            </a>
         </section>
 
-        <!-- Education & Core Competencies Section -->
-        <section id="education" class="domains" style="background-color: var(--bg-primary);">
+        <!-- Technical Expertise Matrix -->
+        <section class="section section-alt" id="expertise">
             <div class="container">
-                <h2 class="section-title">Education &amp; Core Stack</h2>
-                <div class="domain-grid">
-                    <div class="domain-card">
-                        <h3>Education</h3>
-                        <ul class="education-list">
-                            <li>
-                                <strong>MSc in Machine Learning and Artificial Intelligence (EQF Level 7)</strong><br>
-                                <span class="text-secondary">Liverpool John Moores University, UK · 2020 – 2022</span>
-                            </li>
-                            <li>
-                                <strong>PG Diploma in Machine Learning &amp; AI (EQF Level 6)</strong><br>
-                                <span class="text-secondary">IIIT Bangalore · 2020 – 2021</span>
-                            </li>
-                            <li>
-                                <strong>B.E. in Information Technology (EQF Level 6)</strong><br>
-                                <span class="text-secondary">Rajiv Gandhi Technical University, India · 2013 – 2017</span>
-                            </li>
-                        </ul>
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">03 / Technical Stack</span>
+                        <h2 class="section-title">Full-Stack AI Architecture</h2>
                     </div>
-                    <div class="domain-card">
-                        <h3>Core Technical Stack</h3>
-                        <div class="tags-container">
-                            <span class="tech-tag">Multi-Agent Systems</span>
-                            <span class="tech-tag">Model Context Protocol (MCP)</span>
-                            <span class="tech-tag">Automated Evals &amp; LLM-as-Judge</span>
-                            <span class="tech-tag">Neo4j Knowledge Graphs</span>
-                            <span class="tech-tag">vLLM &amp; TensorRT-LLM</span>
-                            <span class="tech-tag">DeepSpeed &amp; FSDP</span>
-                            <span class="tech-tag">Kubernetes &amp; Ray</span>
-                            <span class="tech-tag">200G NVIDIA GPU Clusters</span>
-                            <span class="tech-tag">Python / C++ / Rust</span>
-                            <span class="tech-tag">PyTorch &amp; Fine-Tuning (LoRA/RL)</span>
-                            <span class="tech-tag">Tabular Foundation Models</span>
-                            <span class="tech-tag">Azure / GCP / AWS</span>
-                            <span class="tech-tag">BigQuery &amp; Protobuf Telemetry</span>
-                            <span class="tech-tag">Runtime Guardrails</span>
-                            <span class="tech-tag">Claude Code &amp; Agentic SDLC</span>
-                            <span class="tech-tag">Jetson &amp; Snapdragon Edge AI</span>
+                    <p class="section-desc">
+                        Depth across frontier agentic patterns, distributed GPU compute, evaluation harnesses, and production cloud engineering.
+                    </p>
+                </div>
+
+                <div class="expertise-grid">
+                    <div class="expertise-card">
+                        <div class="expertise-icon"><i class="fas fa-diagram-project"></i></div>
+                        <h3>Agentic AI &amp; Frontier LLMs</h3>
+                        <p>End-to-end cognitive systems, structured memory, and automated verification.</p>
+                        <div class="tag-list">
+                            <span class="tag">Autonomous Swarms</span>
+                            <span class="tag">Model Context Protocol (MCP)</span>
+                            <span class="tag">Closed-Loop Planning</span>
+                            <span class="tag">Recursive Self-Improvement</span>
+                            <span class="tag">Neo4j Causal Graphs</span>
+                            <span class="tag">Graph RAG</span>
+                            <span class="tag">LangGraph / LlamaIndex</span>
+                            <span class="tag">Automated Evals &amp; LLM-as-Judge</span>
+                            <span class="tag">LoRA / QLoRA / RL Loops</span>
+                            <span class="tag">Tabular Foundation Models</span>
+                            <span class="tag">VLM Screen Automation</span>
+                        </div>
+                    </div>
+
+                    <div class="expertise-card">
+                        <div class="expertise-icon"><i class="fas fa-microchip"></i></div>
+                        <h3>AI Infra, Serving &amp; Edge</h3>
+                        <p>High-throughput training and inference from 200G multi-node GPU clusters to edge silicon.</p>
+                        <div class="tag-list">
+                            <span class="tag">vLLM</span>
+                            <span class="tag">TensorRT-LLM</span>
+                            <span class="tag">Triton Inference Server</span>
+                            <span class="tag">DeepSpeed / FSDP / Megatron-LM</span>
+                            <span class="tag">200G QSFP NVIDIA Clusters</span>
+                            <span class="tag">CUDA / NCCL / DGX</span>
+                            <span class="tag">Kubernetes (EKS/GKE/AKS)</span>
+                            <span class="tag">Ray &amp; Docker</span>
+                            <span class="tag">NVIDIA Jetson</span>
+                            <span class="tag">Qualcomm Snapdragon SNPE</span>
+                            <span class="tag">ONNX / Quantization</span>
+                        </div>
+                    </div>
+
+                    <div class="expertise-card">
+                        <div class="expertise-icon"><i class="fas fa-shield-halved"></i></div>
+                        <h3>Backend, Cloud &amp; Governance</h3>
+                        <p>Deterministic control planes, execution-trace telemetry, and 0-to-1 leadership.</p>
+                        <div class="tag-list">
+                            <span class="tag">Python / C++ / Rust</span>
+                            <span class="tag">FastAPI &amp; Async Services</span>
+                            <span class="tag">Redis Working Memory</span>
+                            <span class="tag">FAISS / Chroma / Cosmos DB</span>
+                            <span class="tag">Azure (Synapse / ADF / ACA)</span>
+                            <span class="tag">GCP (BigQuery / Protobuf)</span>
+                            <span class="tag">AWS</span>
+                            <span class="tag">Runtime Permission Guardrails</span>
+                            <span class="tag">Claude Code / Agentic SDLC</span>
+                            <span class="tag">IP &amp; Patent Strategy</span>
+                            <span class="tag">Executive Advisory</span>
                         </div>
                     </div>
                 </div>
             </div>
-            <a href="#leadership" class="scroll-down-btn" aria-label="Scroll to Leadership">
-                <i class="fas fa-chevron-down"></i>
-            </a>
         </section>
 
-        <!-- Leadership / Philosophy Section -->
-        <section id="leadership" class="about" style="background-color: var(--bg-secondary);">
+        <!-- Experience Timeline -->
+        <section class="section" id="experience">
             <div class="container">
-                <h2 class="section-title">Engineering Philosophy</h2>
-                <div class="scope-grid">
-                    <div class="scope-item">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">04 / Career Trajectory</span>
+                        <h2 class="section-title">Professional Experience</h2>
+                    </div>
+                    <p class="section-desc">
+                        From founding AI architecture in London to Google AI evaluation programs and global enterprise platforms.
+                    </p>
+                </div>
+
+                <div class="timeline">
+                    <div class="role-row">
+                        <div class="role-meta-col">
+                            <span class="role-date">FEB 2026 – PRESENT</span>
+                            <div class="role-company">LEC AI Limited</div>
+                            <div class="role-loc">London Export Corp Group · London, UK</div>
+                        </div>
+                        <div>
+                            <h3 class="role-title">Principal AI Architect (Founding AI Hire)</h3>
+                            <ul class="work-points">
+                                <li>Built the in-house AI engineering function from zero across LEC AI, LEC Robotics, and LEC Beverages—owning AI strategy, architecture, production delivery, and hiring.</li>
+                                <li>Architected <strong>Donnie</strong> (Conductor planner, autonomous swarms, runtime permission guardrails, MCP-native integration substrate) and a 4-layer memory + Neo4j Causal Intelligence Graph with <strong>5 patent-grade IP claims</strong>.</li>
+                                <li>Shipped <strong>Bishop</strong> (tabular FM), <strong>DOM</strong> (closed-loop RL/VLM autonomous marketing), <strong>Scout</strong> (VLM browser automation), and co-authored <strong>Verdict (arXiv:2610.20778)</strong>.</li>
+                                <li>Engineered hybrid Azure + on-premise 4-node 200G NVIDIA GPU cluster running <code>vLLM</code>, automated evaluation suites, and agentic SDLC pipelines.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="role-row">
+                        <div class="role-meta-col">
+                            <span class="role-date">OCT 2025 – JAN 2026</span>
+                            <div class="role-company">Turing Inc</div>
+                            <div class="role-loc">Google AI Program · London, UK</div>
+                        </div>
+                        <div>
+                            <h3 class="role-title">Senior AI Consultant — Agentic AI</h3>
+                            <ul class="work-points">
+                                <li>Designed a scalable agentic evaluation orchestration layer benchmarking multi-turn LLM agents across Gemini, OpenAI, and Anthropic models.</li>
+                                <li>Built containerized Kubernetes parallel execution (Docker workers + queue scheduling), LLM-as-Judge state-delta auto-raters, and GCP BigQuery / Protobuf trace telemetry.</li>
+                                <li>Delivered end-to-end dataset validation and delivery pipelines integrating GCP and Workspace APIs across training and evaluation cycles.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="role-row">
+                        <div class="role-meta-col">
+                            <span class="role-date">JUN 2022 – OCT 2025</span>
+                            <div class="role-company">Capgemini Engineering</div>
+                            <div class="role-loc">Bangalore, India</div>
+                        </div>
+                        <div>
+                            <h3 class="role-title">Lead AI Engineer</h3>
+                            <ul class="work-points">
+                                <li>Architected an enterprise GenAI platform automating distributed training (DeepSpeed/FSDP), quantization, and TensorRT-LLM serving across AWS, GCP, Azure, Jetson, and Snapdragon.</li>
+                                <li>Led 10–15 AI engineers delivering SLMs, multi-agent RAG, Ericsson Azure Digital Twin, and medical ViT diagnostics; spearheaded <strong>CES 2025</strong> &amp; <strong>NRF</strong> showcases.</li>
+                                <li>Awarded Capgemini's <strong>2024 Annual Engineering Excellence Award</strong>.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="role-row">
+                        <div class="role-meta-col">
+                            <span class="role-date">SEP 2019 – MAY 2022</span>
+                            <div class="role-company">ConnectWise Inc</div>
+                            <div class="role-loc">Pune, India</div>
+                        </div>
+                        <div>
+                            <h3 class="role-title">AI/ML Engineer</h3>
+                            <ul class="work-points">
+                                <li>Managed cloud infrastructure for an enterprise backup &amp; recovery platform and built low-latency ML microservices for anomaly detection and fault prediction.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="role-row">
+                        <div class="role-meta-col">
+                            <span class="role-date">JUL 2017 – AUG 2019</span>
+                            <div class="role-company">Calsoft Inc</div>
+                            <div class="role-loc">Pune, India</div>
+                        </div>
+                        <div>
+                            <h3 class="role-title">Software Engineer</h3>
+                            <ul class="work-points">
+                                <li>Engineered Python data collection engines, RESTful converged-infrastructure integrations, and Dockerized IaaS / ML benchmarking microservices.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Principles & Education -->
+        <section class="section section-alt" id="philosophy">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">05 / Principles &amp; Credentials</span>
+                        <h2 class="section-title">How I Build Frontier Systems</h2>
+                    </div>
+                </div>
+
+                <div class="principles-grid">
+                    <div class="principle-card">
+                        <span class="principle-num">01 / VERIFICATION</span>
                         <h3>Evals Before Vibes</h3>
-                        <p>Every prompt, model swap, or agent workflow must clear deterministic execution-trace and state-delta evaluation harnesses before touching production.</p>
+                        <p>No model upgrade, prompt edit, or agent skill ships without passing deterministic execution-trace and state-delta evaluation harnesses.</p>
                     </div>
-                    <div class="scope-item">
+                    <div class="principle-card">
+                        <span class="principle-num">02 / SAFETY BOUNDARY</span>
                         <h3>Deterministic Control Planes</h3>
-                        <p>Keep LLM reasoning bounded by explicit schemas, typed decisions, MCP tool contracts, and runtime permission guardrails—never trust prompt text alone for safety.</p>
+                        <p>Keep probabilistic LLM reasoning strictly separated from typed schemas, MCP tool contracts, idempotent ledgers, and runtime permission guardrails.</p>
                     </div>
-                    <div class="scope-item">
-                        <h3>Research-to-Production Velocity</h3>
-                        <p>A notebook or benchmark is only step one. I design systems that move cleanly from novel architectures and IP into maintainable, observable services.</p>
+                    <div class="principle-card">
+                        <span class="principle-num">03 / VELOCITY</span>
+                        <h3>Research to Production</h3>
+                        <p>Treat papers, benchmarks, and prototypes as inputs to durable systems—shipping clean, maintainable services that compound value over time.</p>
                     </div>
-                    <div class="scope-item">
+                    <div class="principle-card">
+                        <span class="principle-num">04 / TELEMETRY</span>
                         <h3>Fail Fast &amp; Loud</h3>
-                        <p>Instrument latency, token cost, drift, and failure modes from day one so regressions surface immediately in telemetry—not through customer escalations.</p>
+                        <p>Instrument latency, token budgets, confidence distributions, and failure modes from day one so regressions surface immediately in observability.</p>
+                    </div>
+                </div>
+
+                <div class="edu-grid">
+                    <div class="edu-card">
+                        <span class="mono">2020 – 2022 · EQF LEVEL 7</span>
+                        <h4>MSc in Machine Learning &amp; Artificial Intelligence</h4>
+                        <p>Liverpool John Moores University, UK</p>
+                    </div>
+                    <div class="edu-card">
+                        <span class="mono">2020 – 2021 · EQF LEVEL 6</span>
+                        <h4>PG Diploma in Machine Learning &amp; AI</h4>
+                        <p>International Institute of Information Technology (IIIT), Bangalore</p>
+                    </div>
+                    <div class="edu-card">
+                        <span class="mono">2013 – 2017 · EQF LEVEL 6</span>
+                        <h4>B.E. in Information Technology</h4>
+                        <p>Rajiv Gandhi Technical University, India</p>
                     </div>
                 </div>
             </div>
-            <a href="#blog" class="scroll-down-btn" aria-label="Scroll to Writing">
-                <i class="fas fa-chevron-down"></i>
-            </a>
         </section>
 
-        <!-- Writing & Research Highlights Section -->
-        <section id="blog" class="blog-preview">
+        <!-- Research & Engineering Notes -->
+        <section class="section" id="writing">
             <div class="container">
-                <div style="display: flex; justify-content: space-between; align-items: end; margin-bottom: 3rem; flex-wrap: wrap; gap: 1rem;">
-                    <h2 class="section-title" style="margin-bottom: 0;">Research &amp; Engineering Notes</h2>
-                    <a href="blog/index.html" class="text-accent">View blog archive -&gt;</a>
+                <div class="section-head">
+                    <div>
+                        <span class="eyebrow">06 / Technical Writing</span>
+                        <h2 class="section-title">Papers &amp; Architecture Notes</h2>
+                    </div>
+                    <a href="blog/index.html" class="btn btn-secondary btn-sm">Blog Archive <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <div class="blog-grid">
-                    <a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener" class="blog-card">
-                        <span class="blog-date">Oct 2026 · arXiv:2610.20778</span>
-                        <h3>Verdict: Encode Once, Decide Many</h3>
-                        <p>Single-pass ModernBERT encoder with structured attention masks for calibrated, option-order-invariant typed organizational decisions.</p>
-                        <span class="text-accent text-mono" style="font-size: 0.8rem;">Research Paper</span>
+                <div class="writing-grid">
+                    <a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener" class="writing-card">
+                        <div>
+                            <span class="badge badge-warm" style="margin-bottom: 0.75rem;">arXiv · Oct 2026</span>
+                            <h3>Verdict: Encode Once, Decide Many</h3>
+                            <p style="margin-top: 0.5rem;">Single-pass ModernBERT encoder with structured attention masks for calibrated, option-order-invariant typed organizational decisions.</p>
+                        </div>
+                        <span class="writing-link">Read paper -></span>
                     </a>
 
-                    <a href="blog/designing-agentic-ai.html" class="blog-card">
-                        <span class="blog-date">Engineering Note</span>
-                        <h3>Designing Agentic AI Systems Beyond the "Toy Demo" Phase</h3>
-                        <p>Why naive agent loops fail in production and how to build robust state management, memory layers, and verification harnesses.</p>
-                        <span class="text-accent text-mono" style="font-size: 0.8rem;">Architecture</span>
+                    <a href="blog/designing-agentic-ai.html" class="writing-card">
+                        <div>
+                            <span class="badge badge-blue" style="margin-bottom: 0.75rem;">Architecture Note</span>
+                            <h3>Designing Agentic AI Beyond the "Toy Demo" Phase</h3>
+                            <p style="margin-top: 0.5rem;">Why naive agent loops break in production and how explicit state graphs, layered memory, and verification harnesses solve reliability.</p>
+                        </div>
+                        <span class="writing-link">Read article -></span>
                     </a>
 
-                    <a href="https://github.com/rarenicks/claude-devfleet" target="_blank" rel="noopener" class="blog-card">
-                        <span class="blog-date">Dec 2026 · Open Source</span>
-                        <h3>Claude DevFleet: Parallel Coding Agents in Isolated Worktrees</h3>
-                        <p>Orchestrating autonomous Claude Code agents with MCP tools, sub-mission dependency graphs, and live SSE streaming.</p>
-                        <span class="text-accent text-mono" style="font-size: 0.8rem;">Agentic SDLC</span>
-                    </a>
-                </div>
-            </div>
-            <a href="#contact" class="scroll-down-btn" aria-label="Scroll to Contact">
-                <i class="fas fa-chevron-down"></i>
-            </a>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="about">
-            <div class="container">
-                <h2 class="section-title">Get in Touch</h2>
-                <p style="max-width: 650px;">
-                    Based in London, UK (eligible to work in the UK without visa sponsorship). If you are building frontier Applied AI, multi-agent platforms, or high-scale LLM infrastructure, let's connect.
-                </p>
-                <div style="margin-top: 2rem; display: flex; gap: 1.25rem; flex-wrap: wrap;">
-                    <a href="mailto:ai.avdhesh@gmail.com" class="btn btn-primary" title="Email Me">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            style="vertical-align: text-bottom; margin-right: 5px;">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
-                            </path>
-                            <polyline points="22,6 12,13 2,6"></polyline>
-                        </svg>
-                        Email Me
-                    </a>
-                    <a href="https://www.linkedin.com/in/avdheshchouhan/" target="_blank" rel="noopener" class="btn btn-outline"
-                        title="LinkedIn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            style="vertical-align: text-bottom; margin-right: 5px;">
-                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                            </path>
-                            <rect x="2" y="9" width="4" height="12"></rect>
-                            <circle cx="4" cy="4" r="2"></circle>
-                        </svg>
-                        LinkedIn
-                    </a>
-                    <a href="https://github.com/rarenicks" target="_blank" rel="noopener" class="btn btn-outline" title="GitHub">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            style="vertical-align: text-bottom; margin-right: 5px;">
-                            <path
-                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                            </path>
-                        </svg>
-                        GitHub
-                    </a>
-                    <a href="https://arxiv.org/abs/2610.20778" target="_blank" rel="noopener" class="btn btn-outline"
-                        title="Verdict arXiv Paper">
-                        arXiv:2610.20778
-                    </a>
-                    <a href="Avdhesh_Chouhan_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline"
-                        title="Download Resume">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                            style="vertical-align: text-bottom; margin-right: 5px;">
-                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                            <polyline points="7 10 12 15 17 10"></polyline>
-                            <line x1="12" y1="15" x2="12" y2="3"></line>
-                        </svg>
-                        Download Resume
+                    <a href="https://github.com/rarenicks/claude-devfleet" target="_blank" rel="noopener" class="writing-card">
+                        <div>
+                            <span class="badge badge-green" style="margin-bottom: 0.75rem;">Open Source · Dec 2026</span>
+                            <h3>Claude DevFleet: Parallel Coding Agents in Worktrees</h3>
+                            <p style="margin-top: 0.5rem;">Dispatching autonomous Claude Code agents across isolated git worktrees with MCP tools, sub-missions, and live SSE streaming.</p>
+                        </div>
+                        <span class="writing-link">Explore repository -></span>
                     </a>
                 </div>
             </div>
         </section>
 
+        <!-- Contact -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <div class="contact-box">
+                    <div>
+                        <span class="eyebrow">07 / Connect</span>
+                        <h2>Building frontier AI systems <span class="serif-italic">that actually ship?</span></h2>
+                        <p>
+                            I'm based in London and enjoy collaborating with frontier AI labs, engineering leaders, and builders solving hard problems in Applied AI, multi-agent orchestration, evaluations, and GPU infrastructure.
+                        </p>
+                        <div class="contact-actions">
+                            <a href="mailto:ai.avdhesh@gmail.com" class="btn btn-primary">
+                                <i class="fas fa-envelope"></i> Email Me
+                            </a>
+                            <button type="button" class="btn btn-secondary" id="copyEmailBtn">
+                                <i class="fas fa-copy"></i> Copy Email
+                            </button>
+                            <a href="https://www.linkedin.com/in/avdheshchouhan/" target="_blank" rel="noopener" class="btn btn-secondary">
+                                <i class="fab fa-linkedin"></i> LinkedIn
+                            </a>
+                            <a href="https://github.com/rarenicks" target="_blank" rel="noopener" class="btn btn-secondary">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="Avdhesh_Chouhan_Resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+                                <i class="fas fa-file-pdf"></i> Resume PDF
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card-right">
+                        <div class="contact-kv">
+                            <span>Location</span>
+                            <strong>London, United Kingdom</strong>
+                        </div>
+                        <div class="contact-kv">
+                            <span>UK Work Auth</span>
+                            <strong>Full Right to Work (No Sponsorship)</strong>
+                        </div>
+                        <div class="contact-kv">
+                            <span>Email</span>
+                            <strong>ai.avdhesh@gmail.com</strong>
+                        </div>
+                        <div class="contact-kv">
+                            <span>Research</span>
+                            <strong>arXiv:2610.20778 (Verdict)</strong>
+                        </div>
+                        <div class="contact-kv">
+                            <span>GitHub</span>
+                            <strong>@rarenicks</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Avdhesh Singh Chouhan · London, UK</p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 Avdhesh Singh Chouhan · Principal AI Architect · London, UK</span>
+            <span class="mono" style="font-size: 0.76rem;">Built for speed · Zero framework bloat</span>
         </div>
     </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
     <script src="assets/js/interactions.js"></script>
 </body>
